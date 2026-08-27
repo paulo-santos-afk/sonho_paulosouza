@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Contato - Meu Sonho</title>
+    <link rel="icon" type="image/jpg" href="img/sonho.jfif">
+    <link rel="stylesheet" type="text/css" href="estilo.css"/>
+</head>
+<body>
+    <header>
+        <div class="logo">Meu Sonho</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Sonho</a></li>
+                <li><a href="hoje.html">Hoje</a></li>
+                <li><a href="futuro.html">Futuro</a></li>
+                <li><a href="contato.html" class="ativo">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <main class="conteudo-principal fade-in">
+        <div class="cartao">
+            <h1>Entre em Contato</h1>
+            <hr><br>
+            
+            <form action="#" method="POST">
+               <center> <div class="grupo-form"><br><br><br>
+                    <label for="nome">Nome:</label>
+                    <input type="text" name="nome" required minlength="3" maxlength="50" placeholder="Digite o seu nome" pattern="[A-Za-zÀ-ú\s]+"/><br><br><br>
+                </div></center>
+               <center><div class="grupo-form"><br><br>
+                    <label for="email">Email:</label>
+                    <input type="email" name="email" required placeholder="Digite o e-mail" pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$" title="Digite um e-mail válido (ex: seuemail@dominio.com)" /><br><br><br>
+                </div></center>
+
+            <center> <div class="grupo-form"><br><br>
+                    <label for="avaliacao">Avaliação da consulta:</label>
+                    <select id="avaliacao" name="avaliacao" required>
+                        <option value="" disabled >Selecione uma nota...</option>
+                        <option value="0">0</option>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                    </select><br><br><br>
+                </div></center>
+
+                <center><div class="grupo-form"><br>
+                   
+                    Comentário:<br><textarea id="comentario" name="comentario" cols="60" rows="12" placeholder="Deixe seu comentário aqui!"></textarea>
+                </div></center>
+
+                <center>  <div class="botoes-form">
+                    <button type="submit" class="btn-enviar">Enviar</button>
+                    <button type="reset" class="btn-limpar">Limpar</button>
+                </div></center>
+            </form>
+        </div>
+    </main><br><br><br><br><br>
+    <footer>
+        <hr>
+        <a href="#" class="topo"><img src="img/seta.jpg" alt="Voltar ao topo" height="40"/></a>
+        <h5>Paulo de Souza Santos 2026 - &copy; Todos os direitos reservados<br>Trabalho acadêmico sem fins lucrativos</h5>
+    </footer>
+</body>
+</html>
